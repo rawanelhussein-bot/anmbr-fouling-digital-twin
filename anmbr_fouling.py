@@ -9,7 +9,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-INTRO_VIDEO = os.path.join(BASE_DIR, "assets", "intro.mp4")
+INTRO_VIDEO = os.path.join(BASE_DIR, "intro.mp4")
 SPLASH_SECONDS = 3.5
 
 # 1. إعدادات الصفحة
