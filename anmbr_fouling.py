@@ -963,3 +963,38 @@ else:
 - Cost values are entered by the user; none are assumed.
             """
         )
+        
+        
+        
+        
+        
+        
+    st.divider()
+st.markdown(
+    """
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <div style="
+        font-family: 'Poppins', sans-serif;
+        background: rgba(255, 255, 255, 0.03);
+        border-left: 3px solid #f59e0b;
+        border-radius: 6px;
+        padding: 10px 14px;
+        margin-top: 8px;
+        font-size: 0.9rem;
+        line-height: 1.65;
+        color: #e2e8f0;
+    ">
+        <div style="color: #fbbf24; font-weight: 700; font-size: 0.96rem;">
+            Rawan Elhussein Ahmed Awad
+        </div>
+        <div style="color: #fde68a; font-weight: 500; font-size: 0.88rem;">
+            Chemical Engineering
+        </div>
+        <div>Contact: <span style="color: #38bdf8;">Rawanelhusseinnew@gmail.com</span></div>
+        <div style="color: #cbd5e1; font-size: 0.84rem;">
+            © 2026 Rawan Elhussein. All rights reserved.
+        </div>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
