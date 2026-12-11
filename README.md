@@ -12,7 +12,7 @@ Or manually:
 
 ```bash
 pip install -r requirements.txt
-streamlit run app.py
+streamlit run anmbr_fouling.py
 ```
 
 ## Deploy online (free)
