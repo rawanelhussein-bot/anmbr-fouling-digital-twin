@@ -15,10 +15,8 @@ pip install -r requirements.txt
 streamlit run anmbr_fouling.py
 ```
 
-## Deploy online (free)
-
-1. Push this folder to a GitHub repository.
-2. Go to https://share.streamlit.io, sign in with GitHub, choose the repo and set the main file to `app.py`.
+## Visit online (free)
+Link: Streamlit https://share.google/ylQKLNSoZnuE948d8
 
 ## Notes
 
